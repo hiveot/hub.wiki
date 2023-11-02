@@ -1,6 +1,6 @@
 # Releases
 
-## 20232.12: planned
+## 2023.12: planned
 * openweathermap - Weather service protocol binding
 
 ## 2023.11: In progress
