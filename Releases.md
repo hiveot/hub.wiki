@@ -3,10 +3,10 @@
 ## 2023.12: planned
 * openweathermap - Weather service protocol binding
 
-## 2023.11: In progress
-* Typescript library (hive.js repo)
-* zwavejs - zwave protocol binding using zwavejs (hive.js repo)
-* hiveoview - dashboard viewer for web browsers (hive.js repo)
+## 2023.11: zwave and UI - In progress
+* hivelib - typescript library (hive.ts repo)
+* zwavejs - zwave protocol binding using zwavejs (hive.ts repo)
+* hiveoview - dashboard viewer for web browsers (hive.ts repo)
 
 ---
 ## 2023.10-alpha: Adding core services:
